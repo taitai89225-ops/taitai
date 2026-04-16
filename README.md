@@ -1,2 +1,6 @@
-# taitai
-個人リポジトリ
+# About me
+name nomurataichi 
+hobby baseball
+
+
+
